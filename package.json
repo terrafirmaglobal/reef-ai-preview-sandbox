@@ -1,0 +1,16 @@
+{
+  "name": "reef-isolated-stackblitz-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node extract.mjs",
+    "dev": "vite --host 0.0.0.0",
+    "prebuild": "node extract.mjs",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "fflate": "0.8.2",
+    "three": "0.186.1",
+    "vite": "8.4.1"
+  }
+}
