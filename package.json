@@ -1,5 +1,5 @@
 {
-  "name": "reef-isolated-stackblitz-preview",
+    "name": "reef-isolated-vercel-preview",
   "private": true,
   "type": "module",
   "scripts": {
