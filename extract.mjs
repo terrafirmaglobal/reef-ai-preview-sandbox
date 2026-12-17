@@ -1,8 +1,8 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { unzipSync } from 'fflate';
-// Build the isolated preview from the explicitly versioned current bundle.
-const archiveName = 'reef-ai-current-20261217-b.zip';
+// Build exact current isolated bundle version C.
+const archiveName = 'reef-ai-current-20261217-c.zip';
 const archive = readFileSync(new URL(`./${archiveName}`, import.meta.url));
 const files = unzipSync(archive);
 for (const [name, data] of Object.entries(files)) {
