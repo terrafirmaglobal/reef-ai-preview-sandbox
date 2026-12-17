@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { unzipSync } from 'fflate';
-const archive = readFileSync(new URL('./reef-ai-preview-source-latest.zip', import.meta.url));
+const archive = readFileSync(new URL('./reef-ai-live-preview-20261216.zip', import.meta.url));
 const files = unzipSync(archive);
 for (const [name, data] of Object.entries(files)) {
   const path = resolve(process.cwd(), name);
