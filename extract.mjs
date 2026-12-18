@@ -1,8 +1,8 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { unzipSync } from 'fflate';
-// Build exact isolated version V: irregular bommie habitat and generated mineral surface detail.
-const archiveName = 'reef-ai-current-20261218-v.zip';
+// Build exact isolated version W: camera points toward the turtle and dolphin in midwater.
+const archiveName = 'reef-ai-current-20261218-w.zip';
 const archive = readFileSync(new URL(`./${archiveName}`, import.meta.url));
 const files = unzipSync(archive);
 for (const [name, data] of Object.entries(files)) {
