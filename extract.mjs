@@ -1,8 +1,8 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { unzipSync } from 'fflate';
-// Restore the isolated mottled sandbar / loose shoals habitat iteration AL.
-const archiveName = 'reef-ai-current-20261218-al.zip';
+// Restore the isolated patch-reef shoulders / mottled sand habitat iteration AL2.
+const archiveName = 'reef-ai-current-20261219-al2.zip';
 const archive = readFileSync(new URL(`./${archiveName}`, import.meta.url));
 const files = unzipSync(archive);
 for (const [name, data] of Object.entries(files)) {
