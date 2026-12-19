@@ -1,8 +1,8 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { unzipSync } from 'fflate';
-// Restore last known forward-facing Reef baseline H while newer habitat variants are reviewed.
-const archiveName = 'reef-ai-current-20261218-h.zip';
+// Restore the isolated mottled sandbar / loose shoals habitat iteration AL.
+const archiveName = 'reef-ai-current-20261218-al.zip';
 const archive = readFileSync(new URL(`./${archiveName}`, import.meta.url));
 const files = unzipSync(archive);
 for (const [name, data] of Object.entries(files)) {
