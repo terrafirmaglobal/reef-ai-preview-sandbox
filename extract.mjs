@@ -1,8 +1,8 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { unzipSync } from 'fflate';
-// Restore the isolated dolphin-scale candidate M5; stable preview alias remains separate.
-const archiveName = 'reef-ai-current-20261224-m5.zip';
+// Isolated M12 preview branch; does not alter the production branch.
+const archiveName = 'reef-ai-current-20261225-m12.zip';
 const archive = readFileSync(new URL(`./${archiveName}`, import.meta.url));
 const files = unzipSync(archive);
 for (const [name, data] of Object.entries(files)) {
